@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "NYTWOLF_GAME",
+			"Path": "..\\Source\\NYTWOLF_GAME.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "NYTWOLF_GAMEEditor",
+			"Path": "..\\Source\\NYTWOLF_GAMEEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

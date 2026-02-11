@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\unreal projects\\NYTWOLF_GAME\\Source\\NYTWOLF_GAME\\NYTWOLF_GAME.Build.cs",
+		"D:\\unreal projects\\NYTWOLF_GAME\\Source\\NYTWOLF_GAME.Target.cs",
+		"D:\\unreal projects\\NYTWOLF_GAME\\Source\\NYTWOLF_GAMEEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}

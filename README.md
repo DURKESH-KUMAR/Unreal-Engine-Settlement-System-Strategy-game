@@ -1,73 +1,35 @@
-# Unreal Engine Settlement System Strategy Game
+# Settlement Strategy Game (Unreal Engine)
 
-A settlement‑based strategy game prototype built with **Unreal Engine**,
-featuring core systems for settlement management, resource gathering,
-unit command, and tactical gameplay.
+> An early prototype of a settlement strategy game in Unreal Engine 5.5.
 
-------------------------------------------------------------------------
+The project sets up the world for a settlement game: a hand-painted environment, a third-person character and a day counter exposed from C++. The resource and building rules were prototyped separately in [Settlement-System-CPP](https://github.com/DURKESH-KUMAR/Settlement-System-CPP).
 
-## 🚀 Overview
+## Files
 
-This project showcases the foundation of a strategy game focused on
-settlement expansion and management.\
-It is designed to be modular and extensible for future RTS or simulation
-mechanics.
+- `NYTWOLF_GAME.uproject` - Unreal project
+- `Source/NYTWOLF_GAME/DayNightCycle.cpp` - day counter actor
+- `Source/NYTWOLF_GAME/NYTWOLF_GAMECharacter.cpp` - third-person template character
+- `Content/Blueprint/` - project Blueprints
+- `Content/HandPaintedEnvironment/` - environment assets
+- `Content/enemy/` - enemy assets
 
-------------------------------------------------------------------------
+## Getting started
 
-## 🛠️ Features
+```bash
+git clone --depth 1 https://github.com/DURKESH-KUMAR/Unreal-Engine-Settlement-System-Strategy-game.git
+cd Unreal-Engine-Settlement-System-Strategy-game
+```
 
--   Top‑down strategy camera system\
--   Settlement building and expansion system\
--   Resource collection and management\
--   Unit spawning and basic AI behavior\
--   Player HUD with resource indicators\
--   C++ and Blueprint hybrid architecture
+The repository is large (about 1.4 GB), so `--depth 1` skips the older history.
 
-------------------------------------------------------------------------
+1. Install Unreal Engine **5.5** and Visual Studio 2022 with the **Game development with C++** workload.
+2. Right-click `NYTWOLF_GAME.uproject` and choose **Generate Visual Studio project files**.
+3. Open `NYTWOLF_GAME.uproject`, let Unreal build the `NYTWOLF_GAME` module when asked, then press **Play**.
 
-## 📦 Project Structure
+## License
 
-/Config -- Unreal Engine configuration files\
-/Content -- Assets, maps, meshes, materials\
-/Source -- C++ source code\
-Unreal-Engine-Settlement-System-Strategy-game.uproject
+Released under the MIT License.
 
-------------------------------------------------------------------------
+## Author
 
-## 🎮 Getting Started
-
-### Prerequisites
-
--   Unreal Engine 5.3 or later\
--   Visual Studio 2022 (with C++ development tools installed)
-
-### Setup
-
-1.  Clone the repository:
-
-    ``` bash
-    git clone https://github.com/DURKESH-KUMAR/Unreal-Engine-Settlement-System-Strategy-game.git
-    ```
-
-2.  Open the `.uproject` file in Unreal Engine.\
-
-3.  Build the C++ project if prompted.\
-
-4.  Press **Play** in the editor to run the prototype.
-
-------------------------------------------------------------------------
-
-## 🧠 Future Improvements
-
--   Advanced AI systems\
--   Combat mechanics\
--   Multiplayer support\
--   Expanded UI/UX\
--   Economy balancing
-
-------------------------------------------------------------------------
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
